@@ -1,0 +1,13 @@
+  正在确定要还原的项目…
+  所有项目均是最新的，无法还原。
+CSC : warning WFAC010: 从 D:\agentSpace\Codex\2026-11-17\new-chat\outputs\PIVReminder\PIVReminder\app.manifest 中删除高 DPI 设置，并通过 Application.SetHighDpiMode API 或“ApplicationHighDpiMode”项目属性进行配置 [D:\agentSpace\Codex\2026-11-17\new-chat\outputs\PIVReminder\PIVReminder\PIVReminder.csproj]
+  PIVReminder -> D:\agentSpace\Codex\2026-11-17\new-chat\outputs\PIVReminder\PIVReminder\bin\Release\net8.0-windows\PIVReminder.dll
+  PIVReminder.Verification -> D:\agentSpace\Codex\2026-11-17\new-chat\outputs\PIVReminder\PIVReminder.Verification\bin\Release\net8.0-windows\PIVReminder.Verification.dll
+
+已成功生成。
+
+CSC : warning WFAC010: 从 D:\agentSpace\Codex\2026-11-17\new-chat\outputs\PIVReminder\PIVReminder\app.manifest 中删除高 DPI 设置，并通过 Application.SetHighDpiMode API 或“ApplicationHighDpiMode”项目属性进行配置 [D:\agentSpace\Codex\2026-11-17\new-chat\outputs\PIVReminder\PIVReminder\PIVReminder.csproj]
+    1 个警告
+    0 个错误
+
+已用时间 00:00:02.78

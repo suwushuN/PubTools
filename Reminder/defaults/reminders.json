@@ -1,0 +1,76 @@
+{
+  "Mode": 0,
+  "CustomDays": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "GraceSeconds": 60,
+  "Items": [
+    {
+      "Id": "13df5497-3bbc-452a-a5fc-f5c8e418ebec",
+      "Time": "09:15:00",
+      "Content": "安排每日工作计划",
+      "IsEnabled": true,
+      "DaysOfWeek": null
+    },
+    {
+      "Id": "bffa0d17-237c-426a-ad9f-49c3f5f8626b",
+      "Time": "10:00:00",
+      "Content": "喝水、放松眼睛 5 分钟并站立活动",
+      "IsEnabled": true,
+      "DaysOfWeek": null
+    },
+    {
+      "Id": "e623a6d9-7594-4b66-9373-ed47f3d67f47",
+      "Time": "11:00:00",
+      "Content": "喝水、放松眼睛 5 分钟并站立活动",
+      "IsEnabled": true,
+      "DaysOfWeek": null
+    },
+    {
+      "Id": "18299d17-5548-4569-96c7-30f7d03eece8",
+      "Time": "11:35:00",
+      "Content": "自定义提醒",
+      "IsEnabled": true,
+      "DaysOfWeek": null
+    },
+    {
+      "Id": "4171ed0c-c47b-437c-b466-afd3835f46f6",
+      "Time": "14:00:00",
+      "Content": "喝水、放松眼睛 5 分钟并站立活动",
+      "IsEnabled": true,
+      "DaysOfWeek": null
+    },
+    {
+      "Id": "93a97a11-3218-4ee4-b321-6c74cdf4611d",
+      "Time": "15:00:00",
+      "Content": "休息 15 分钟",
+      "IsEnabled": true,
+      "DaysOfWeek": null
+    },
+    {
+      "Id": "24fbd27f-3c51-4fbd-86fa-30a18c4108be",
+      "Time": "16:00:00",
+      "Content": "下午茶，走路活动 5～10 分钟",
+      "IsEnabled": true,
+      "DaysOfWeek": null
+    },
+    {
+      "Id": "f1053d0c-0ffe-41f3-970d-5c1fe6594e20",
+      "Time": "17:00:00",
+      "Content": "喝水、放松眼睛 5 分钟并站立活动",
+      "IsEnabled": true,
+      "DaysOfWeek": null
+    },
+    {
+      "Id": "cfe0172b-dd4c-4ed6-9a23-2f89c9e32138",
+      "Time": "17:50:00",
+      "Content": "自定义提醒",
+      "IsEnabled": true,
+      "DaysOfWeek": null
+    }
+  ]
+}

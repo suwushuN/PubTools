@@ -1,0 +1,8 @@
+﻿<Window x:Class="PIVReminder.Views.ReminderPopupWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="工作提醒" Width="360" Height="230" Topmost="True" ShowActivated="False" ShowInTaskbar="False" ResizeMode="NoResize" WindowStyle="None" Background="#F8FAFC">
+<Border x:Name="Frame" BorderThickness="4" Padding="12">
+<Border.BorderBrush><SolidColorBrush Color="#2563EB"/></Border.BorderBrush>
+<Grid><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+<TextBlock Text="工作提醒" FontWeight="Bold" FontSize="18" Margin="0,0,0,10"/>
+<ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto"><ItemsControl x:Name="Messages"><ItemsControl.ItemTemplate><DataTemplate><TextBlock Text="{Binding Caption}" TextWrapping="Wrap" Margin="0,0,0,10"/></DataTemplate></ItemsControl.ItemTemplate></ItemsControl></ScrollViewer>
+<Button Grid.Row="2" Content="关闭 · 确认全部提醒" HorizontalAlignment="Right" Click="CloseClicked"/>
+</Grid></Border></Window>
